@@ -1,0 +1,6 @@
+{
+  "name": "CMR Infrastructure O&M Portal",
+  "description": "Enterprise Water Supply O&M Management Portal for CMR Infrastructure Pvt. Ltd. covering 9 regional sites, OHT & pump monitoring, RA bill management, HRMS attendance, and field operator forms.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

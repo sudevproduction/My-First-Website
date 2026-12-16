@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #2563EB;
+  --color-on-accent: #FFFFFF;
+  --color-accent-container: #DBEAFE;
+  --color-on-accent-container: #1E40AF;
+
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #DCFCE7;
+  --color-on-success-container: #14532D;
+
+  --color-warning: #C2410C;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FFEDD5;
+  --color-on-warning-container: #7C2D12;
+
+  --color-critical: #B91C1C;
+  --color-on-critical: #FFFFFF;
+  --color-critical-container: #FEE2E2;
+  --color-on-critical-container: #7F1D1D;
+
+  --color-light-primary: #001F34;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #12354E;
+  --color-light-on-primary-container: #CCE5FF;
+
+  --color-light-secondary: #42636B;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #C5E9F2;
+  --color-light-on-secondary-container: #11353C;
+
+  --color-light-tertiary: #2D1900;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #482D04;
+  --color-light-on-tertiary-container: #FFDDB6;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+
+  --color-light-background: #FAF9FB;
+  --color-light-on-background: #1A1C1E;
+  --color-light-surface: #FAF9FB;
+  --color-light-surface-dim: #DADADC;
+  --color-light-surface-bright: #FAF9FB;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F4F3F5;
+  --color-light-surface-container: #EEEDF0;
+  --color-light-surface-container-high: #E8E8EA;
+  --color-light-surface-container-highest: #E3E2E4;
+  --color-light-on-surface: #1A1C1E;
+  --color-light-surface-variant: #DFE3EA;
+  --color-light-on-surface-variant: #42474D;
+  --color-light-outline: #73777E;
+  --color-light-outline-variant: #C2C7CD;
+  --color-light-inverse-surface: #2F3032;
+  --color-light-inverse-on-surface: #F1F0F3;
+  --color-light-inverse-primary: #AACAE9;
+
+  --font-display: "Duru Sans", sans-serif;
+  --font-headline: "Duru Sans", sans-serif;
+  --font-title: "Mulish", sans-serif;
+  --font-body: "Mulish", sans-serif;
+  --font-label: "Mulish", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+}
+
+@layer base {
+  body {
+    font-family: "Mulish", sans-serif;
+    background-color: #FAF9FB;
+    color: #1A1C1E;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1 !important;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  user-select: none;
+}
+
+@media print {
+  @page {
+    margin: 14mm;
+  }
+  aside,
+  header,
+  nav.fixed,
+  .no-print {
+    display: none !important;
+  }
+  main {
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+  body.printing-letter > *:not(#correspondence-print-portal) {
+    display: none !important;
+  }
+  body.printing-letter #correspondence-print-portal {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #FFFFFF !important;
+    color: #111827 !important;
+  }
+}
